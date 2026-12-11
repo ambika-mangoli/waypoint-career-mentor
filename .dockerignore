@@ -1,4 +1,29 @@
-venv
-__pycache__
-.git
+
+# Environment variables and API secrets
+.env
+*.env
 backend/.env
+
+# Python virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Git files
+.git/
+.gitignore
+
+# VS Code settings
+.vscode/
+
+# Temporary diagnostic scripts
+check_models.py
+backend/check_models.py
+backend/test_gemini.py
