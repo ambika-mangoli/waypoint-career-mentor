@@ -4,8 +4,7 @@
 // each tool's form, calls the FastAPI backend, and renders results.
 // ============================================================
 
-const API_BASE = "http://127.0.0.1:8000";
-
+const API_BASE = "";
 // ---- Icons (simple stroke SVGs, one per tool) -----------------------------
 
 const ICONS = {
